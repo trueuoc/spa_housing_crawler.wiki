@@ -9,7 +9,7 @@
 
 > El cometido principal de esta 1ª fase es obtener todos los links que contienen listados de los anuncios de viviendas en alquiler y venta del portal **idealista.com**. Estos links se almacenan en el fichero [links.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/additional_csv/links.csv).
 
-### ¿Por qué es necesario este archivo?
+### ¿Por qué es necesario este archivo (_links.csv_)?
 
 El rastreador que alimenta el dataset de **spanish_houses** requiere como punto de partida un fichero que contenga los enlaces de las páginas en los que se haya el listado de anuncios
 
