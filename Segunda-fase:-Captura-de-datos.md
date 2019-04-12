@@ -9,7 +9,7 @@
 
 > El cometido principal de esta 2ª fase es capturar la información de las viviendas en alquiler y venta del portal **idealista.com**. Por cada provincia se genera un archivo csv ([houses_bizkaia.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/province_houses/houses_bizkaia.csv), [houses_madrid.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/province_houses/houses_madrid.csv), ...)
 
-### ¿Por qué son necesario estos archivo (houses_bizkaia.csv ...) ?
+### ¿Por qué son necesario estos archivos (houses_bizkaia.csv ...) ?
 
 El dataset **spanish_houses** finalmente se compone integrando toda la información contenida en estos archivos csv provinciales.
 
