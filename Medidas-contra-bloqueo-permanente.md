@@ -14,6 +14,6 @@ Dada la ingente cantidad de peticiones que requiere la obtención de informació
 
 ## Reinicio y recuperación de enlaces tras bloqueo
 
-Aún y todo, si bien con medidas tomadas permiten una obtención satisfactoria de la información, no evitan del todo que, de cuando en cuando, se produzcan bloqueos. Para que estos bloqueos no resulten permanentes, se han eliminado los reintentos tras caída, y en su lugar, se han instaurado una serie de temporizadores que detienen las peticiones por un tiempo.
+Aún y todo, si bien las medidas tomadas permiten una obtención satisfactoria de la información, no evitan del todo que, de cuando en cuando, se produzcan bloqueos. Para que estos bloqueos no resulten permanentes, se han eliminado los reintentos tras caída, y en su lugar, se han instaurado una serie de temporizadores que detienen las peticiones por un tiempo.
 
 Además, se ha implementado un mecanismo para ir almacenando temporalmente todas las peticiones de páginas denegadas para que, pasado un tiempo considerable, se vuelva a intentar de forma automatizada.
