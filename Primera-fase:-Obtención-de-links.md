@@ -11,7 +11,7 @@
 
 ### ¿Por qué es necesario este archivo (_links.csv_)?
 
-El rastreador que alimenta el dataset de **spanish_houses** requiere como punto de partida un fichero que contenga los enlaces de las páginas en los que se haya el listado de anuncios
+El rastreador que alimenta el dataset de **spanish_houses** requiere como punto de partida un fichero que contenga los enlaces de las páginas en los que se halla el listado de anuncios
 
 ### ¿Cómo funciona esta primera fase?
 
