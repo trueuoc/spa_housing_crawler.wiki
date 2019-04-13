@@ -1,6 +1,6 @@
 # Medidas contra bloqueo permanente
 
-Dada la ingente cantidad de peticiones que requiere la obtención de información del portal **idealistas.com**, se han tomado una serie de medidas para lograr que éste se acabe pudiendo realizar:
+Dada la ingente cantidad de peticiones que requiere la obtención de información del portal **idealista.com**, se han tomado una serie de medidas para lograr que éste se acabe pudiendo realizar:
 
 <br />
 
