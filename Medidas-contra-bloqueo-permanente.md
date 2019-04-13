@@ -8,7 +8,7 @@ Dada la ingente cantidad de peticiones que requiere la obtención de informació
 
 + Con ánimo de evitar bloqueos, se ha añadido un middleware llamado **Random-Useragent** que hace que el rastreador utilice un User-Agent distinto por cada petición.
 + Además, se ha añadido otro middleware llamado **Rotating Proxies** para hacer que las peticiones fueran hechas desde distinta dirección cada vez
-+ Por la misma razón, se han limitado las peticiones concurrentes, y se ha instaurado un retardo de 1 segundo por petición
++ Por la misma razón, se han limitado las peticiones concurrentes, y se ha instaurado un retardo de 1 segundo por petición, además de distintos retardos entre distintos procesos iterativos
 
 <br />
 
