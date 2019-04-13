@@ -25,7 +25,7 @@ Una vez se dispone ya del archivo **links.csv**, en esta segunda fase se selecci
 
 + El rastreador que se encarga de recorrer todas las páginas de cada listado de anuncios, acceder luego a cada anuncio, y parsear finalmente la información de interés se puede hallar en el archivo [houses.py](https://github.com/trueuoc/spa_housing_crawler/blob/master/spa_housing_crawler/spiders/houses.py), contenido en la carpeta `spiders`.
 
-Para ejecutar dicho rastreador, se ha escrito un script llamado que automatiza el proceso de leer el fichero *links.csv* y lanzar el rastreador para cada enlace de listados de anuncios. Además, se ha implementado un selector basado en interfaz gráfica para seleccionar la o las provincias de las que se quiera obtener información.
+Para ejecutar dicho rastreador, se ha escrito un script llamado [main_houses.py](https://github.com/trueuoc/spa_housing_crawler/blob/master/main_houses.py) que automatiza el proceso de leer el fichero *links.csv* y lanzar un rastreador por cada enlace de listados de anuncios. Además, se ha implementado un selector basado en interfaz gráfica para seleccionar la o las provincias de las que se quiera obtener información.
 
 <br />
 <p align="center">
@@ -33,4 +33,4 @@ Para ejecutar dicho rastreador, se ha escrito un script llamado que automatiza e
 </p>
 <br />
 
-Este script se puede encontrar en el fichero [main_houses.py](https://github.com/trueuoc/spa_housing_crawler/blob/master/main_houses.py), y como salida, genera una serie de archivos csv (uno por cada provincia seleccionada) que se almacenan en la carpeta `province_houses`.
+El script [main_houses.py](https://github.com/trueuoc/spa_housing_crawler/blob/master/main_houses.py), como salida, genera una serie de archivos csv (uno por cada provincia seleccionada) que contienen ya información de las casas. Éstos se almacenan en la carpeta `province_houses`.
