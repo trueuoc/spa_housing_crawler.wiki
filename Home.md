@@ -8,7 +8,7 @@
 
 Este proyecto ha sido desarrollado por **Marcos Rullan** y **Haritz Laboa**, en el marco de la asignatura Ciclo y vida de los Datos del máster de Ciencia de Datos de la UOC.
 
-En él se ha implementado un rastreador mediante **Scrapy** que obtiene información sobre venta y alquiler de viviendas de España. Mayormente, los datos se han extraído del portal **idealista.com**. 
+En él se ha implementado un rastreador mediante **Scrapy** que, mediante la técnica de *web scraping* obtiene información sobre venta y alquiler de viviendas de España. Mayormente, los datos se han extraído del portal **idealista.com**. 
 
 Dada la enorme cantidad de viviendas que hay en el portal, y dada también la clara motivación académica del proyecto, se ha buscado practicar un scraping respetuoso que no generase en ningún momento una gran cantidad de tráfico en poco tiempo. Por ello, se ha optado por implementar el rastreador de forma modular con 3 fases que pueden ser ejecutadas en momentos distintos:
 
