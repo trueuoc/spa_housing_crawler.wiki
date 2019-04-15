@@ -7,15 +7,25 @@
 <br />
 <br />
 
-> La idea de esta ultima fase reside en unificar cada fichero obtenido en la segunda fase y a su vez añadir a cada provincia escaneada datos de interés para entender posibles diferencias de precios entre provincias.
+> La idea de esta ultima fase reside en unificar cada fichero obtenido en la etapa anterior, a la par que integrando información socio-económica provincial. De este modo, a la salida de esta última fase, se generará el dataset final de **spanish_houses**
 
-### ¿Cómo funciona esta segunda fase?
-Cuando se han obtenido todas las casas de las diferentes provincias se va proceder a extraer datos de interés de la web de [Instituto Nacional de Estadistica](http://www.ine.es) de cara a añadir mas información a cada registros. El proceso entrara en las diferentes webs de datos que se han seleccionado y extraerá los datos de las tablas de 2018.
-Una vez se dispone de estos datos y con la ayuda de un notebook en jupyter, se unificaran todos los ficheros de casas y a su vez, se añadirá los datos del INE y de las rentas medias de cada provincia (estas rentas se descargaron en csv de: [agencia tributaria](https://www.agenciatributaria.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfCodPostal/2016/jrubikf15b9305df2e5d53b0bbd20afaea102233fc84fd9.html) y [eustat](http://www.eustat.eus/bankupx/pxweb/es/spanish/-/PX_2380_rpf_rp22_2p.px#axzz5kVI8ElHo)) para finalmente generar un CSV llamado spanish_houses.csv.
+<br />
 
-El proceso para realizar esta fase será:
-+ Ejecutar el script: main_additional.py
-+ Abrir el notebook y ejecutar cada fila
+### ¿Cómo funciona esta tercera fase?
+Para esta tercera fase, se han añadido datos extraídos de la [agencia tributaria](https://www.agenciatributaria.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfCodPostal/2016/jrubikf15b9305df2e5d53b0bbd20afaea102233fc84fd9.html) y [eustat](http://www.eustat.eus/bankupx/pxweb/es/spanish/-/PX_2380_rpf_rp22_2p.px#axzz5kVI8ElHo), los cuales pueden encontrarse en los siguientes archivos:
 
-### Por que usar jupyter y no otro script
-Dado que estamos hablando de nombres de poblaciones y no de identificadores únicos (números) y que estas poblaciones pueden llamarse de diferente manera según el idioma de la población, se puede dar el caso de que se produzca algún error a la hora de unificar la información. Por este motivo, creemos que es mas fácil, en caso de error repararlo.
++ [rentas_PV.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/additional_csv/rentas_PV.csv)
++ [rentas_espanya.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/additional_csv/rentas_espanya.csv)
+
+Una vez incorporados dichos ficheros, se ha generado un rastreador llamado [main_additional.py](https://github.com/trueuoc/spa_housing_crawler/blob/master/main_additional.py) para recolectar más datos socio-económicos, esta vez del [Instituto Nacional de Estadistica](http://www.ine.es):
+
++ [addinfo.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/additional_csv/addinfo.csv)
+
+Finalmente, una vez obtenidos todos los datos adicionales necesarios, por medio del notebook de jupyter [concat all houses files.ipynb](https://github.com/trueuoc/spa_housing_crawler/blob/master/concat%20all%20houses%20files.ipynb) se han integrado los datos de viviendas de todas las provincias extraídas en la etapa anterior, junto con los datos socio-económicos provinciales, creando finalmente el fichero que contiene el dataset definitivo:
+
++ [spanish_houses.csv](https://github.com/trueuoc/spa_housing_crawler/blob/master/spanish_houses.csv)
+
+<br />
+
+### ¿Por que emplear un notebook de Jupyter para integrar los datos?
+Debido a la necesidad de unificar poblaciones mediante su nombre, y no mediante id-s únicas numéricas, el análisis de integración resulta más apropiado llevarlo a cabo con un *notebook* que con un script tradicional.
