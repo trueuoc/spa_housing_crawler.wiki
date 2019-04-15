@@ -28,4 +28,4 @@ Finalmente, una vez obtenidos todos los datos adicionales necesarios, por medio 
 <br />
 
 ### ¿Por que emplear un notebook de Jupyter para integrar los datos?
-Debido a la necesidad de unificar poblaciones mediante su nombre, y no mediante id-s únicas numéricas, el análisis de integración resulta más apropiado llevarlo a cabo con un *notebook* que con un script tradicional.
+Debido a la necesidad de unificar poblaciones mediante su nombre, y no mediante id-s únicos numéricos, el análisis de integración resulta más apropiado llevarlo a cabo con un *notebook* que con un script tradicional.
