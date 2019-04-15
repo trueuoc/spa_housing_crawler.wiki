@@ -16,5 +16,5 @@ Dada la enorme cantidad de viviendas que hay en el portal, y dada también la cl
 
 + [1.fase: Obtención de links](https://github.com/trueuoc/spa_housing_crawler/wiki/Primera-fase:-Obtención-de-links)
 + [2.fase: Captura de datos](https://github.com/trueuoc/spa_housing_crawler/wiki/Segunda-fase:-Captura-de-datos)
-+ 3.fase: TODO
++ [3.fase: Unificar y enriquecer](https://github.com/trueuoc/spa_housing_crawler/wiki/Tercera-fase:-Unificar-y-enriquecer)
 + [Anexo: Medidas contra bloqueo permanente](https://github.com/trueuoc/spa_housing_crawler/wiki/Medidas-contra-bloqueo-permanente)
