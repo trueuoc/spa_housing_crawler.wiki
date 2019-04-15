@@ -11,7 +11,7 @@
 
 ### ¿Cómo funciona esta segunda fase?
 Cuando se han obtenido todas las casas de las diferentes provincias se va proceder a extraer datos de interés de la web de [Instituto Nacional de Estadistica](http://www.ine.es) de cara a añadir mas información a cada registros. El proceso entrara en las diferentes webs de datos que se han seleccionado y extraerá los datos de las tablas de 2018.
-Una vez se dispone de estos datos y con la ayuda de un notebook en jupyter, se unificaran todos los ficheros de casas y a su vez, se añadirá los datos del INE y de las rentas medias de cada provincia (estas rentas se descargaron en csv, [agencia tributaria](https://www.agenciatributaria.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfCodPostal/2016/jrubikf15b9305df2e5d53b0bbd20afaea102233fc84fd9.html) y [eustat](http://www.eustat.eus/bankupx/pxweb/es/spanish/-/PX_2380_rpf_rp22_2p.px#axzz5kVI8ElHo)) para finalmente generar un CSV llamado spanish_houses.csv.
+Una vez se dispone de estos datos y con la ayuda de un notebook en jupyter, se unificaran todos los ficheros de casas y a su vez, se añadirá los datos del INE y de las rentas medias de cada provincia (estas rentas se descargaron en csv de: [agencia tributaria](https://www.agenciatributaria.es/AEAT/Contenidos_Comunes/La_Agencia_Tributaria/Estadisticas/Publicaciones/sites/irpfCodPostal/2016/jrubikf15b9305df2e5d53b0bbd20afaea102233fc84fd9.html) y [eustat](http://www.eustat.eus/bankupx/pxweb/es/spanish/-/PX_2380_rpf_rp22_2p.px#axzz5kVI8ElHo)) para finalmente generar un CSV llamado spanish_houses.csv.
 
 El proceso para realizar esta fase será:
 + Ejecutar el script: main_additional.py
