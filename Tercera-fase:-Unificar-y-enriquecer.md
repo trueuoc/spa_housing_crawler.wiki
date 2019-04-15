@@ -2,7 +2,7 @@
 
 <br />
 <p align="center">
-<img src="https://nhg.secure.footprint.net/-/media/Articles/Green-building-house-Development-Environmental-Conservation-Magnifier-Scrutiny.jpg?t=20170613T101854Z" width='400' class="centerImage">
+<img src="https://blog.schneider-electric.com/wp-content/uploads/2015/07/Data-integration-blog.jpg" width='400' class="centerImage">
 </p>
 <br />
 <br />
